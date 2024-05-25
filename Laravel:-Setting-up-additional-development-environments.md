@@ -17,3 +17,5 @@ If setting up an addition development environment (e.g. on a new computer)... af
 5) Migrate the database with:
 
 `php artisan migrate`
+
+6) Ensure `storage` and `bootstrap/cache` directories are writable by the web server (e.g. www-data)
