@@ -19,3 +19,7 @@ If setting up an addition development environment (e.g. on a new computer)... af
 `php artisan migrate`
 
 6) Ensure `storage` and `bootstrap/cache` directories are writable by the web server (e.g. www-data)
+
+7) Build package files with:
+
+`npm run build`
