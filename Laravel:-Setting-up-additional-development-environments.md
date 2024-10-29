@@ -20,6 +20,8 @@ If setting up an addition development environment (e.g. on a new computer)... af
 
 6) Ensure `storage` and `bootstrap/cache` directories are writable by the web server (e.g. www-data)
 
-7) Build package files with:
+7) If using 'sqlite' for database, ensure 'database' directory is writable by the web server (e.g. www-data)
+
+8) Build package files with:
 
 `npm run build`
